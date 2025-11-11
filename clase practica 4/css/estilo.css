@@ -1,0 +1,15 @@
+        .container-app {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: #F9FAFB;
+        }
+        .section-content {
+            flex-grow: 1;
+        }
+        .shadow-docente {
+            box-shadow: 0 10px 15px -3px rgba(30, 64, 175, 0.1), 0 4px 6px -2px rgba(30, 64, 175, 0.05);
+        }
+        .shadow-estudiante {
+             box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.1), 0 4px 6px -2px rgba(16, 185, 129, 0.05);
+        }
